@@ -6,7 +6,7 @@ Use the `checkStatus` or `runData` functions to check the status of your automat
 Example implementation:
 
 ```
-import { trigger } from 'axiom-ai-helper'
+import { checkStatus } from 'axiom-ai-helper'
 
 ...
 
